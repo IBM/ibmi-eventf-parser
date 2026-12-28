@@ -386,7 +386,7 @@ export class Parser {
     // Normalize the location in case the location is a relative path
     location = normalize(location).toString();
 
-    // After normalization, / will be change to \ for windows path,
+    // After normalization, / will be changed to \ for windows path,
     // so have to change it back.
     location = location.replace(/\\/g, '/');
     return location;

@@ -175,7 +175,7 @@ export class MapTable {
 	/**
 	 * Adds file information to the map.
 	 * 
-	 * @param Tecord The File ID record.
+	 * @param record The File ID record.
 	 */
 	public addFileInformation(record: FileIDRecord) {
 		const range = this.createOpenEndedSourceLineRange(record);
@@ -454,7 +454,7 @@ export class MapTable {
 
 			// Split the current range in half at the point of expansion's output start,
 			// insert the expansion between the two halves, and shift the outputs of the
-			// remaining ranges (starting with the second half) by the mount of the expansion.
+			// remaining ranges (starting with the second half) by the amount of the expansion.
 			const extraRange = new SourceLineRange(expanded);
 
 			expanded.setOutputEndLine(expansion.getOutputStartLine() - 1);
@@ -543,7 +543,7 @@ export class MapTable {
 	}
 
 	/**
-	 * Calculates the line number based on the initial number and how many lines where 
+	 * Calculates the line number based on the initial number and how many lines were 
 	 * shifted in the expansion process.
 	 * 
 	 * @param range `SourceLineRange` that contains mapping information.

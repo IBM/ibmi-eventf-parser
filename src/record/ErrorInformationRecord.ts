@@ -6,7 +6,7 @@ import { IRecordT } from "./IRecordT";
 import { IRecord } from "./IRecord";
 
 /**
- * This class represents a Error Information record in an events file.
+ * This class represents an Error Information record in an events file.
  */
 export class ErrorInformationRecord implements IRecord {
 	// Source file name corresponding to file id - is computed later
@@ -56,7 +56,7 @@ export class ErrorInformationRecord implements IRecord {
 	/**
 	 * Set the file name.
 	 * 
-	 * @param fileName The file id.
+	 * @param fileName The file name.
 	 */
 	public setFileName(fileName: string) {
 		this.fileName = fileName;
