@@ -216,7 +216,7 @@ export class ExpansionProcessor implements IProcessor {
 	 * from its output file to its input files. An ["sub"] events file supports mapping of
 	 * errors if all of its processor blocks support error mappings.
 	 * For individual processor blocks in the events file:
-	 * For compile processor blocks, when they come after pre-compile processor blocks(s),
+	 * For compile processor blocks, when they come after pre-compile processor block(s),
 	 * mapping is considered to be supported. If they do not come after pre-compile
 	 * block(s), there is no need to do mappings, so mapping is not considered supported.
 	 * For pre-compile processor blocks (which will have temporary output members),

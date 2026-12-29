@@ -18,7 +18,7 @@ import { TimestampRecord } from "./record/TimestampRecord";
  * This interface defines a backbone for processing Events File Records.
  * 
  * As the Events File Format gets more complex and more used, the parsing logic
- * should be seperated from the processing logic. A different processor could
+ * should be separated from the processing logic. A different processor could
  * potentially be associated with Events Files generated for different purposes.
  * 
  * For instance, an SQL compile might need a different processor to make use of the
@@ -95,7 +95,7 @@ export interface IProcessor {
 	 * After parsing all records in the Events File, this method will be called to
 	 * process the records.
 	 * 
-	 * @return True if post-processing was succesful or false otherwise.
+	 * @return True if post-processing was successful or false otherwise.
 	 */
 	doPostProcessing(): boolean;
 
@@ -103,7 +103,7 @@ export interface IProcessor {
 	 * Before parsing all records in the Events File, this method will be called to
 	 * allow the processor to perform initialization.
 	 * 
-	 * @return True if pre-processing was succesful or false otherwise.
+	 * @return True if pre-processing was successful or false otherwise.
 	 */
 	doPreProcessing(): boolean;
 
@@ -111,7 +111,7 @@ export interface IProcessor {
 	 * After all records in the Events File are processed, this method is called to
 	 * return all the errors from all the processor blocks (ProcessorBlock) of the
 	 * Events File. Since each ProcessorBlock contains an array of errors, the result
-	 * will be returned as a array of those arrays.
+	 * will be returned as an array of those arrays.
 	 * 
 	 * @return An array of arrays of all parsed errors from all processor blocks of
 	 * the Events File (one list for each processor block).
